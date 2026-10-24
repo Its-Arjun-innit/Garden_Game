@@ -102,15 +102,15 @@ export default function CafeMinigame({ onReturn }) {
             ✕
           </button>
           <div className="book-open-container">
-            <img
-              src="/Sprites/Game Elements/Book_open.png"
-              alt="Open Book"
-              draggable="false"
+            {/* Blank placeholder until new memory book art is added */}
+            <div
               style={{
-                maxWidth: '80%',
+                width: '80%',
                 maxHeight: '80%',
-                imageRendering: 'pixelated',
-                userSelect: 'none'
+                aspectRatio: '16 / 9',
+                background: '#f3ead2',
+                border: '12px solid #2e6b34',
+                borderRadius: '12px'
               }}
             />
           </div>
